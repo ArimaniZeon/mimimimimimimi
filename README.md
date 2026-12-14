@@ -1,5 +1,7 @@
 # Mimimimimimimi! / 咪咪咪咪咪咪咪！ / ミミミミミミミ！ / 미미미미미미미ㄲ (`v1.0.0`)
 
+**▶ Play Online / 線上遊玩 / ブラウザで遊ぶ / 온라인 플레이**: [https://arimanizeon.github.io/mimimimimimimi/](https://arimanizeon.github.io/mimimimimimimi/)
+
 [English](#english) | [繁體中文](#繁體中文) | [日本語](#日本語) | [한국어](#한국어)
 
 ---
@@ -11,7 +13,10 @@
 You awaken inside a sealed, window-taped apartment with no memory of how you got there and no way out. As you move through the living area, kitchen, washroom, bathroom, toilet, and entryway across repeating waking cycles, warm meals—and a handwritten note—mysteriously appear on the table. Every choice you make, what you eat (or refuse to eat), and how you react in the pitch-black room determines the truth you uncover and the ending you reach.
 
 ### How to Play
-Simply open `index.html` directly in any modern browser—no installation, server, or internet connection required.
+Play directly in your browser—no download or installation required:
+👉 **[https://arimanizeon.github.io/mimimimimimimi/](https://arimanizeon.github.io/mimimimimimimi/)**
+
+*(You can also download and open `index.html` locally to play completely offline.)*
 
 - **Mobile / Touch**: Use the lower-left virtual joystick to move, drag anywhere on the screen to look around, and tap the interaction buttons when near objects.
 - **Desktop / Keyboard & Mouse**: Move with `W A S D` or Arrow keys, drag the mouse to look around, and press `E` / `Enter` / `Space` (or click) to interact and advance dialogue.
@@ -44,7 +49,10 @@ This project is an unofficial, non-commercial fan-made derivative work inspired 
 玩家在門窗封死的陌生公寓部屋內醒來，失去昨日之前的記憶，手機、錢包與鑰匙全都不翼而飛。隨著一次次入睡與醒來的循環，部屋裡悄悄出現了溫熱的料理與署名「老師請慢用」的便條紙；而在關燈後的漆黑夜裡，模糊晃動的人影與低語逐漸逼近。你選擇吃下桌上的食物、假裝配合、還是堅持抗拒，都將引導出截然不同的展開與結局。
 
 ### 玩法與操作
-直接以瀏覽器開啟 `index.html` 即可離線遊玩，免安裝、免架設伺服器、不需連網。
+直接點開網址即可在手機或電腦瀏覽器中立即遊玩，免下載、免安裝：
+👉 **[https://arimanizeon.github.io/mimimimimimimi/](https://arimanizeon.github.io/mimimimimimimi/)**
+
+*（亦可直接下載 `index.html` 於本機離線開啟遊玩。）*
 
 - **手機操作**：左下角虛擬搖桿移動，拖動畫面轉動視角，靠近可互動的物件時點選右側按鈕互動。
 - **電腦操作**：`W A S D` 或方向鍵移動，滑鼠拖動畫面轉動視角，按 `E`／`Enter`／`空白鍵` 或滑鼠點擊進行互動與推進對白。
@@ -77,7 +85,10 @@ This project is an unofficial, non-commercial fan-made derivative work inspired 
 記憶を失ったまま窓も扉も封鎖された見知らぬアパートの一室で目を覚ましたあなた。眠りと目覚めのサイクルを繰り返すうち、部屋には温かい手料理と「先生、どうぞ召し上がってください」と書かれたメモが現れます。明かりの消えた真っ暗な部屋で揺れる人影の正体とは――。食事を食べるか、拒むか、それとも別の手を打つか。あなたの行動ひとつひとつが物語を大きく分岐させます。
 
 ### 遊び方・操作方法
-`index.html` をブラウザで開くだけでそのまま遊べます。インストール・サーバー構築・インターネット接続は不要です。
+ダウンロード・インストール不要！以下のURLにアクセスするだけで、そのままブラウザで遊べます：
+👉 **[https://arimanizeon.github.io/mimimimimimimi/](https://arimanizeon.github.io/mimimimimimimi/)**
+
+*（`index.html` をダウンロードしてオフラインでローカル再生することも可能です。）*
 
 - **スマートフォン**：左下のバーチャルスティックで移動、画面ドラッグで視点操作、オブジェクトの近くで表示されるボタンをタップして調べます。
 - **パソコン**：`W A S D` または矢印キーで移動、マウスドラッグで視点操作、`E`／`Enter`／`Space` キー（またはクリック）で調べる・セリフ送りができます。
@@ -110,7 +121,10 @@ This project is an unofficial, non-commercial fan-made derivative work inspired 
 창문과 현관문이 굳게 봉쇄된 낯선 원룸에서 어제 이전의 기억을 잃은 채 깨어난 당신. 잠들고 깨어나는 순환이 반복될수록 방 안에는 따뜻한 음식과 「선생님, 맛있게 드세요」라는 쪽지가 나타나고, 불 꺼진 칠흑 같은 어둠 속에서 누군가의 그림자가 다가옵니다. 음식을 먹을지, 거부할지, 혹은 깨어 있는 채로 진실을 마주할지—당신의 모든 선택이 이야기의 결말을 바꿉니다.
 
 ### 플레이 방법
-별도의 설치나 서버, 인터넷 연결 없이 브라우저에서 `index.html` 파일을 열면 바로 플레이할 수 있습니다.
+다운로드나 설치 없이 아래 주소에 접속하면 브라우저에서 바로 플레이할 수 있습니다:
+👉 **[https://arimanizeon.github.io/mimimimimimimi/](https://arimanizeon.github.io/mimimimimimimi/)**
+
+*(또한 `index.html` 파일을 다운로드해 오프라인 로컬 환경에서도 플레이할 수 있습니다.)*
 
 - **모바일**: 왼쪽 아래 가상 조이스틱으로 이동하고, 화면을 드래그해 시점을 회전하며, 사물 가까이에서 나타나는 버튼을 탭해 상호작용합니다.
 - **PC**: `W A S D` 또는 방향키로 이동, 마우스 드래그로 시점 회전, `E` / `Enter` / `Space` 키(또는 클릭)로 상호작용 및 대사를 진행합니다.
